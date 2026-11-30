@@ -1,0 +1,14 @@
+src/assets/js/base-sw.js
+  h_7037025082b470 29-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0c3382bc7dab734ee6cf1cabcb5f55180e9d13db",
+  "prompts": {},
+  "humans": {
+    "h_7037025082b470": {
+      "author": "forfindo <3530766280@qq.com>"
+    }
+  }
+}
