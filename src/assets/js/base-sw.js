@@ -26,11 +26,12 @@ export function initSw(CACHE_TAG, PRECACHE_URLS, version) {
               console.log('[SW] 清除旧缓存:', name);
               return caches.delete(name);
             })
-        );
+        ).finally(() => {
+          // 让新 SW 立即接管所有页面
+          return self.clients.claim();
+        });
       })
     );
-    // 让新 SW 立即接管所有页面
-    self.clients.claim();
   });
 
 // ========== fetch：网络优先，失败回退缓存 ==========
